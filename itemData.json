@@ -1850,5 +1850,61 @@
     {
         "Id": 909054020,
         "name": "Icon_Emote_Ninth_Groupmove"
+    }, 
+    {
+        "Id": 909055001,
+        "name": "Icon_Emote_Unknown_909055001"
+    },
+    {
+        "Id": 909054020,
+        "name": "Icon_Emote_Ninth_Groupmove"
+    },
+    {
+        "Id": 909054019,
+        "name": "Icon_Emote_Scuba_Dance"
+    },
+    {
+        "Id": 909055005,
+        "name": "Icon_Emote_Unknown_909055005"
+    },
+    {
+        "Id": 909055004,
+        "name": "Icon_Emote_Unknown_909055004"
+    },
+    {
+        "Id": 909055002,
+        "name": "Icon_Emote_Unknown_909055002"
+    },
+    {
+        "Id": 909055008,
+        "name": "Icon_Emote_Unknown_909055008"
+    },
+    {
+        "Id": 909055007,
+        "name": "Icon_Emote_Unknown_909055007"
+    },
+    {
+        "Id": 909055006,
+        "name": "Icon_Emote_Unknown_909055006"
+    },
+    {
+        "Id": 909055011,
+        "name": "Icon_Emote_Unknown_909055011"
+    },
+    {
+        "Id": 909055010,
+        "name": "Icon_Emote_Unknown_909055010"
+    },
+    {
+        "Id": 909055009,
+        "name": "Icon_Emote_Unknown_909055009"
+    },
+    {
+        "Id": 909055013,
+        "name": "Icon_Emote_Unknown_909055013"
+    },
+    {
+        "Id": 909055012,
+        "name": "Icon_Emote_Unknown_909055012"
     }
 ]
